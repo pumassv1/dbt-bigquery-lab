@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_parquet
+    database: potent-bulwark-514710-n7
+    schema: raw_parquet
+    tables:
+      - name: raw_transakcje
